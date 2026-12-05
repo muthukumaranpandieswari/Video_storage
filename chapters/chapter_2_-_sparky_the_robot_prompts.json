@@ -1,0 +1,11 @@
+{
+  "chapter_name": "Chapter 2 - Sparky the Robot",
+  "total_scenes": 1,
+  "scenes": [
+    {
+      "scene_id": 1,
+      "visual_prompt": "Bright and colorful 3D Pixar-style animation, cheerful vibe, cute characters, friendly, A small robot learning to move around a clean kitchen table.",
+      "narration_script": "Hey kids! The machine moves step by step to learn its surroundings."
+    }
+  ]
+}
