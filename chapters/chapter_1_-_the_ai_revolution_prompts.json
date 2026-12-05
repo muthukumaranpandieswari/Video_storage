@@ -1,0 +1,16 @@
+{
+  "chapter_name": "Chapter 1 - The AI Revolution",
+  "total_scenes": 2,
+  "scenes": [
+    {
+      "scene_id": 1,
+      "visual_prompt": "Cinematic slow motion shot of an advanced server farm glowing in deep blue neon light.",
+      "narration_script": "It began quietly, in rooms filled with the hum of cooling fans and server racks."
+    },
+    {
+      "scene_id": 2,
+      "visual_prompt": "Close up of abstract digital code patterns constructing a glowing human brain hologram.",
+      "narration_script": "Now, machines are learning to think, to compose, and to construct the future."
+    }
+  ]
+}
