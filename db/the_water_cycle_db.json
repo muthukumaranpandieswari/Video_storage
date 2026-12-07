@@ -1,0 +1,16 @@
+{
+  "topic": "The Water Cycle",
+  "current_level": "basic",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "visual_prompt": "Bright, cheerful, and simple 3D claymation animation style for kids. Safe, clean colors. A friendly smiling sun gently warming a blue cartoon ocean as little water drop characters float up happily.. Highly educational, friendly pacing.",
+      "narration_script": "Hey kids! Today we are learning about The Water Cycle. Let's see how warm sun turns water into vapor!"
+    },
+    {
+      "scene_id": 2,
+      "visual_prompt": "Bright, cheerful, and simple 3D claymation animation style for kids. Safe, clean colors. Happy little blue water droplets hugging together to form a soft white cloud in a light blue sky.. Highly educational, friendly pacing.",
+      "narration_script": "Hey kids! Today we are learning about The Water Cycle. Now, the drops form a big fluffy cloud together!"
+    }
+  ]
+}
